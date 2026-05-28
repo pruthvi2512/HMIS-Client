@@ -26,7 +26,7 @@ export default function AppHeader() {
 
         <Box sx={{ flexGrow: 1, ml: showBack ? 1 : 0 }}>
           <Typography variant="h6" component="div">
-            HMIS
+            HMIS App
           </Typography>
           <Typography variant="body2" color="inherit" sx={{ opacity: 0.85 }}>
             {auth.user ? `${auth.user.fullName} (${auth.user.role})` : "Hospital Management"}
