@@ -12,7 +12,7 @@ import EventAvailableIcon from "@mui/icons-material/EventAvailable";
 import GroupsIcon from "@mui/icons-material/Groups";
 import { useGetPatientsQuery } from "../services/patientApi";
 import { useGetAppointmentsQuery } from "../services/appointmentApi";
-import { useGetBillingSummaryQuery } from "../services/billingApi";
+// import { useGetBillingSummaryQuery } from "../services/billingApi";
 
 function formatISODate(d = new Date()) {
   const yyyy = d.getFullYear();
@@ -25,7 +25,7 @@ export default function DashboardPage() {
   const today = formatISODate();
   const { data: patientsData, isLoading: patientsLoading } = useGetPatientsQuery({ page: 1, limit: 100 });
   const { data: apptData, isLoading: apptLoading } = useGetAppointmentsQuery({ date: today, page: 1, limit: 100 });
-  const { data: revenueData, isLoading: revenueLoading } = useGetBillingSummaryQuery();
+  // const { data: revenueData, isLoading: revenueLoading } = useGetBillingSummaryQuery();
 
   const loading = patientsLoading || apptLoading || revenueLoading;
   const appointments = apptData?.appointments || [];
