@@ -27,7 +27,7 @@ import {
 } from "@mui/material";
 import { Add, Payment, Receipt } from "@mui/icons-material";
 import { useGetPatientsQuery } from "../../../services/patientApi";
-import { useGetInvoicesByPatientQuery, useCreateInvoiceMutation, usePayInvoiceMutation, useGetBillingSummaryQuery } from "../../../services/billingApi";
+// import { useGetInvoicesByPatientQuery, useCreateInvoiceMutation, usePayInvoiceMutation, useGetBillingSummaryQuery } from "../../../services/billingApi";
 
 const paymentMethods = ["Cash", "Card", "Insurance", "Bank Transfer"];
 
