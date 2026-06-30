@@ -13,7 +13,7 @@ export default function ShellLayout() {
 
   return (
     <Box sx={{ display: "flex" }}>
-      <AppHeader />
+      <AppHeader/>
       <Sidebar role={auth.user?.role} />
       <Box
         component="main"
