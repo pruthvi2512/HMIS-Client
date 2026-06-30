@@ -18,7 +18,7 @@ export default function ShellLayout() {
       <Box
         component="main"
         sx={{
-          flexGrow: 1,
+          flexGrow: 6,
           ml: `0px`,
           width: `calc(100% - ${drawerWidth}px)`,
           p: 1,
